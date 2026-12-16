@@ -1,6 +1,6 @@
 # Sequential-Machines-Using-Verilog
-## Reg No: 212226370004
-## Name: SANTHOSH P
+## Reg No: 212226370002
+## Name: monika P
 ## EXPT. NO. :3 DESIGN OF SEQUENTIAL MACHINES USING VERILOG
 ## Aim:
 To design and simulate a Moore-type Finite State Machine (FSM) using
