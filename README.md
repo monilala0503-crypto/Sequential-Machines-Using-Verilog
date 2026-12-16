@@ -100,7 +100,8 @@ o Right-click on the waveform and select Add All Signals to Waveform.
 o Observe how the state transitions based on the input in and how the
 output out changes.
 ## Output:
-<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/18fd9eb0-f41f-4973-9161-8e084033d4a7" />
+<img width="832" height="468" alt="image" src="https://github.com/user-attachments/assets/88ea87df-3e04-417b-b2f3-698d1cfa9fd8" />
+
 
 ## Conclusion:
 • A Moore-based FSM was successfully designed and simulated using Verilog
